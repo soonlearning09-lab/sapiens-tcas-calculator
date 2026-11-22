@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-15T23:19:19.178Z",
+  "generated_at": "2026-11-22T23:59:12.563Z",
   "source": "https://my-tcas.s3.ap-southeast-1.amazonaws.com/mytcas",
-  "course_count": 4748,
+  "course_count": 4783,
   "record_count": 0,
   "duplicates_dropped": 0,
   "records_with_scores": 0,
   "records_with_qual": 0,
-  "programs_without_detail": 4748,
+  "programs_without_detail": 4783,
   "failed": 0
 }
